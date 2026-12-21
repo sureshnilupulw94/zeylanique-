@@ -1,6 +1,6 @@
 import { art } from '@/lib/media'
 import { SCENE_ALT, type SceneName } from '@/lib/scenes'
-import styles from './Art.module.css'
+import styles from './art.module.css'
 
 export type Ratio = '16x9' | '4x5' | '3x4' | '9x16'
 const SIZE: Record<Ratio, [number, number]> = {
