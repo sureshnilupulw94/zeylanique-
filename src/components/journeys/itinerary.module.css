@@ -1,0 +1,27 @@
+.section { margin-top: clamp(3rem, 8vw, 5rem); scroll-margin-top: 6rem; color: var(--espresso, #2b1d16); }
+.h2 { margin: 0 0 0.75rem; font: 500 clamp(1.9rem, 3.6vw, 2.7rem) / 1.12 var(--font-display, 'Cormorant Garamond', serif); }
+.lead { max-width: 60ch; margin: 0 0 1.25rem; line-height: 1.7; color: var(--umber, #4a3426); }
+.draft { max-width: 62ch; margin: 0 0 1.25rem; padding: 0.9rem 1.1rem; border-left: 2px solid var(--bronze, #7a5a33); background: var(--sand, #efe6d6); border-radius: 2px; line-height: 1.6; font-size: 0.9rem; }
+.stays { margin: 0 0 2rem; line-height: 1.6; }
+.days { margin: 0; padding: 0; list-style: none; }
+.day { position: relative; display: grid; grid-template-columns: 3rem 1fr; gap: 0 1.25rem; padding-bottom: 2.25rem; }
+/* The Golden Thread, used once: a fine line running down the days. */
+.day::before { content: ''; position: absolute; left: 1.5rem; top: 2.75rem; bottom: 0.25rem; width: 1px; background: linear-gradient(180deg, var(--bronze, #7a5a33), var(--champagne, #e6d3a8)); }
+.day:last-child::before { display: none; }
+.num { font: 500 1.6rem/1 var(--font-display, 'Cormorant Garamond', serif); color: var(--bronze, #7a5a33); text-align: center; padding-top: 0.2rem; }
+.body { min-width: 0; }
+.label { margin: 0 0 0.35rem; font: 600 0.75rem/1.4 var(--font-body, 'Manrope', sans-serif); letter-spacing: 0.14em; text-transform: uppercase; color: var(--bronze, #7a5a33); }
+.label a { color: inherit; text-underline-offset: 0.2em; }
+.label a:focus-visible { outline: 2px solid var(--bronze, #7a5a33); outline-offset: 3px; }
+.title { margin: 0 0 0.5rem; font: 500 clamp(1.4rem, 2.4vw, 1.8rem) / 1.2 var(--font-display, 'Cormorant Garamond', serif); }
+.text { margin: 0; max-width: 62ch; line-height: 1.7; }
+.moments { margin: 0.75rem 0 0; padding-left: 1.1rem; max-width: 62ch; line-height: 1.6; }
+.overnight { margin: 0.75rem 0 0; font-size: 0.875rem; color: var(--umber, #4a3426); }
+.fine { max-width: 62ch; margin: 0.5rem 0 0; font-size: 0.875rem; color: var(--umber, #4a3426); }
+.actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.5rem; }
+.primary, .ghost { display: inline-flex; align-items: center; min-height: 48px; padding: 0 1.5rem; border-radius: 2px; font: 600 0.9rem var(--font-body, 'Manrope', sans-serif); letter-spacing: 0.04em; text-decoration: none; }
+.primary { background: var(--espresso, #2b1d16); color: var(--ivory, #f8f4ec); border: 1px solid var(--espresso, #2b1d16); }
+.ghost { color: var(--espresso, #2b1d16); border: 1px solid var(--umber, #4a3426); }
+.primary:hover { background: var(--umber, #4a3426); }
+.ghost:hover { background: var(--sand, #efe6d6); }
+.primary:focus-visible, .ghost:focus-visible { outline: 2px solid var(--bronze, #7a5a33); outline-offset: 3px; }

@@ -1,0 +1,5 @@
+.nav { font: 500 0.8125rem/1.2 var(--n-body); color: var(--n-ink-soft); }
+.list { display: flex; flex-wrap: wrap; gap: 0 0.5rem; list-style: none; margin: 0; padding: 0; }
+.list li + li::before { content: '/'; margin-right: 0.5rem; color: var(--n-line); }
+.list a { display: inline-block; padding-block: 0.75rem; color: var(--n-bronze); text-underline-offset: 3px; }
+.list span { display: inline-block; padding-block: 0.75rem; }

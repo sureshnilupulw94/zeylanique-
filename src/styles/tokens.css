@@ -1,0 +1,27 @@
+:root {
+  --espresso-950:#160F0C; --espresso-900:#241711; --espresso-800:#352119;
+  --espresso-700:#4A3024; --espresso-600:#674736; --espresso-500:#85634D;
+  --white:#FFFFFF; --ivory-50:#FCFAF7; --ivory-100:#F8F5EF; --ivory-200:#F1EBE2;
+  --ivory-300:#E8DFD2; --ivory-400:#D6C8B5;
+  --gold-100:#F1E2C7; --gold-200:#E2CDA7; --gold-300:#C7A77B;
+  --gold-400:#B39162; --gold-500:#967348; --gold-600:#76572F;
+  --text-primary:#2A1D17; --text-secondary:#62564D; --text-muted:#73685F; --text-inverse:#FFFFFF;
+  --success:#345C47; --error:#943F37; --warning:#805922; --information:#385568;
+
+  --gradient-gold:linear-gradient(115deg,#87643D 0%,#B89668 20%,#E9D6B1 42%,#F2E3C7 50%,#C3A173 68%,#987346 100%);
+  --gradient-espresso:linear-gradient(135deg,#38231A 0%,#241711 55%,#160F0C 100%);
+
+  --duration-instant:150ms; --duration-fast:250ms; --duration-normal:450ms;
+  --duration-slow:750ms; --duration-editorial:1000ms; --duration-cinematic:1400ms;
+  --ease-standard:cubic-bezier(.2,.65,.3,1);
+  --ease-luxury:cubic-bezier(.16,1,.3,1);
+  --ease-cinematic:cubic-bezier(.65,0,.35,1);
+
+  --container-wide:1600px; --container-main:1360px; --container-content:1120px;
+  --container-editorial:760px; --container-text:640px; --container-form:560px;
+  --gutter:clamp(1.25rem,5.5vw,6rem);
+  --space-section:clamp(4rem,9vw,9rem);
+
+  --radius-sm:2px; --radius-md:4px; --radius-modal:6px;
+  --shadow-float:0 24px 60px -28px rgba(22,15,12,.45);
+}

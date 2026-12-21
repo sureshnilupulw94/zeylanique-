@@ -1,0 +1,7 @@
+.field { display: inline-flex; align-items: center; gap: 0.5rem; }
+.label { font: 600 0.75rem/1 var(--n-body); letter-spacing: 0.12em; text-transform: uppercase; color: inherit; }
+.select { min-height: 2.75rem; padding: 0 0.75rem; border: 1px solid currentColor; border-radius: 2px; background: transparent; color: inherit; font: 500 0.875rem/1 var(--n-body); }
+.select:focus-visible { outline: 2px solid var(--n-gold); outline-offset: 2px; }
+.alt { color: var(--n-ink-soft); }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.note { font: 400 0.8125rem/1.5 var(--n-body); color: var(--n-ink-soft); max-width: 40rem; }

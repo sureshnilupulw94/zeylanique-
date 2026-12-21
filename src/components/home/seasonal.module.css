@@ -1,0 +1,11 @@
+.section { padding: clamp(4rem, 9vw, 7rem) clamp(1.25rem, 5vw, 2rem); color: var(--espresso, #2b1d16); }
+.inner { display: grid; gap: 2.5rem; max-width: 1120px; margin-inline: auto; align-items: center; }
+@media (min-width: 900px) { .inner { grid-template-columns: 1fr 1fr; gap: 4rem; } }
+.eyebrow { margin: 0 0 1.25rem; font: 600 0.75rem/1 var(--font-body, 'Manrope', sans-serif); letter-spacing: 0.18em; text-transform: uppercase; color: var(--bronze, #7a5a33); }
+.title { margin: 0 0 1rem; font: 500 clamp(2rem, 4.2vw, 3.1rem) / 1.1 var(--font-display, 'Cormorant Garamond', serif); }
+.text { margin: 0 0 1.25rem; max-width: 52ch; line-height: 1.7; }
+.link { display: inline-block; padding-block: 0.6rem; color: var(--bronze, #7a5a33); text-underline-offset: 0.25em; }
+.months { margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fill, minmax(7rem, 1fr)); gap: 0.5rem; }
+.months a { display: flex; align-items: center; justify-content: center; min-height: 48px; border: 1px solid var(--umber, #4a3426); border-radius: 2px; text-decoration: none; color: var(--espresso, #2b1d16); }
+.months a:hover { background: var(--sand, #efe6d6); }
+.link:focus-visible, .months a:focus-visible { outline: 2px solid var(--bronze, #7a5a33); outline-offset: 3px; }

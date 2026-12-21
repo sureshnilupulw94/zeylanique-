@@ -1,0 +1,102 @@
+.page {
+  max-width: 760px;
+  margin-inline: auto;
+  padding: clamp(7rem, 14vw, 10rem) clamp(1.25rem, 5vw, 2rem) clamp(4rem, 9vw, 7rem);
+  color: var(--espresso, #2b1d16);
+}
+.eyebrow {
+  font: 600 0.75rem/1 var(--font-body, 'Manrope', sans-serif);
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--bronze, #7a5a33); /* deep bronze, not light gold, for small text */
+  margin: 0 0 1.25rem;
+}
+.title {
+  font: 500 clamp(2.4rem, 5.5vw, 3.75rem) / 1.08 var(--font-display, 'Cormorant Garamond', serif);
+  margin: 0 0 1.25rem;
+}
+.intro {
+  font-size: clamp(1.05rem, 1.6vw, 1.2rem);
+  line-height: 1.7;
+  max-width: 60ch;
+  margin: 0;
+}
+.meta {
+  margin: 1.25rem 0 0;
+  font-size: 0.875rem;
+  color: var(--umber, #4a3426);
+}
+.draft {
+  margin: 1.5rem 0 0;
+  padding: 0.9rem 1.1rem;
+  border-left: 2px solid var(--bronze, #7a5a33);
+  background: var(--sand, #efe6d6);
+  border-radius: 2px;
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+.toc {
+  margin: clamp(2.5rem, 6vw, 3.5rem) 0;
+  padding: 1.5rem 0;
+  border-block: 1px solid var(--cashmere, #d9c9b1);
+}
+.toc ol {
+  margin: 0;
+  padding-left: 1.25rem;
+  columns: 2 16rem;
+  column-gap: 2rem;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+.toc li {
+  break-inside: avoid;
+}
+.toc a {
+  display: inline-block;
+  padding-block: 0.4rem; /* comfortable tap height */
+}
+.section {
+  scroll-margin-top: 6rem;
+  margin-top: clamp(2rem, 5vw, 3rem);
+}
+.section h2 {
+  font: 500 clamp(1.5rem, 2.6vw, 1.9rem) / 1.2 var(--font-display, 'Cormorant Garamond', serif);
+  margin: 0 0 0.9rem;
+}
+.body p,
+.body li {
+  line-height: 1.75;
+  font-size: 1rem;
+}
+.body p {
+  margin: 0 0 1rem;
+}
+.body ul {
+  margin: 0 0 1rem;
+  padding-left: 1.25rem;
+}
+.body li {
+  margin-bottom: 0.5rem;
+}
+.body a,
+.toc a,
+.intro a {
+  color: var(--bronze, #7a5a33);
+  text-underline-offset: 0.2em;
+}
+.body a:focus-visible,
+.toc a:focus-visible {
+  outline: 2px solid var(--bronze, #7a5a33);
+  outline-offset: 3px;
+}
+.body code {
+  font-size: 0.875em;
+  background: var(--sand, #efe6d6);
+  padding: 0.1em 0.35em;
+  border-radius: 2px;
+}
+@media (prefers-reduced-motion: no-preference) {
+  html:focus-within {
+    scroll-behavior: smooth;
+  }
+}

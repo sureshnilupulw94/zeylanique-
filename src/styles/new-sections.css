@@ -1,0 +1,13 @@
+:root {
+  --n-ivory: var(--color-ivory, #f7f3ec);
+  --n-paper: var(--color-white, #fffdf9);
+  --n-cashmere: var(--color-cashmere, #e8dfd2);
+  --n-ink: var(--color-espresso, #2a1f19);
+  --n-ink-soft: var(--color-espresso-soft, #5a4a40);
+  --n-bronze: var(--color-bronze, #7b5a2a); /* small text on light */
+  --n-gold: var(--color-gold, #b99a5b);
+  --n-line: rgba(42, 31, 25, 0.16);
+  --n-display: var(--font-display, var(--font-cormorant, 'Cormorant Garamond', Georgia, serif));
+  --n-body: var(--font-body, var(--font-manrope, Manrope, system-ui, sans-serif));
+  --n-ease: var(--ease-out, cubic-bezier(0.22, 0.61, 0.36, 1));
+}
